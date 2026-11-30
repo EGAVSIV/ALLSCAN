@@ -1,59 +1,5 @@
 [
     {
-        "datetime":"2024-07-19T13:15:00.000Z",
-        "symbol":"NSE:BEL",
-        "open":307.75,
-        "high":310.85,
-        "low":306.8,
-        "close":308.2,
-        "volume":4633308.0
-    },
-    {
-        "datetime":"2024-07-19T14:15:00.000Z",
-        "symbol":"NSE:BEL",
-        "open":308.25,
-        "high":308.75,
-        "low":305.75,
-        "close":306.0,
-        "volume":4787898.0
-    },
-    {
-        "datetime":"2024-07-19T15:15:00.000Z",
-        "symbol":"NSE:BEL",
-        "open":305.95,
-        "high":307.0,
-        "low":305.5,
-        "close":306.8,
-        "volume":3166880.0
-    },
-    {
-        "datetime":"2024-07-22T09:15:00.000Z",
-        "symbol":"NSE:BEL",
-        "open":301.6,
-        "high":310.95,
-        "low":297.3,
-        "close":309.65,
-        "volume":13078382.0
-    },
-    {
-        "datetime":"2024-07-22T10:15:00.000Z",
-        "symbol":"NSE:BEL",
-        "open":309.75,
-        "high":312.25,
-        "low":308.15,
-        "close":310.45,
-        "volume":7194998.0
-    },
-    {
-        "datetime":"2024-07-22T11:15:00.000Z",
-        "symbol":"NSE:BEL",
-        "open":310.2,
-        "high":311.65,
-        "low":309.05,
-        "close":310.9,
-        "volume":2788848.0
-    },
-    {
         "datetime":"2024-07-22T12:15:00.000Z",
         "symbol":"NSE:BEL",
         "open":310.85,
@@ -35998,5 +35944,59 @@
         "low":410.0,
         "close":411.0,
         "volume":2061586.0
+    },
+    {
+        "datetime":"2026-11-30T09:15:00.000Z",
+        "symbol":"NSE:BEL",
+        "open":413.9,
+        "high":415.4,
+        "low":412.1,
+        "close":413.2,
+        "volume":2424621.0
+    },
+    {
+        "datetime":"2026-11-30T10:15:00.000Z",
+        "symbol":"NSE:BEL",
+        "open":413.25,
+        "high":419.6,
+        "low":413.2,
+        "close":419.0,
+        "volume":4317215.0
+    },
+    {
+        "datetime":"2026-11-30T11:15:00.000Z",
+        "symbol":"NSE:BEL",
+        "open":419.0,
+        "high":421.6,
+        "low":417.4,
+        "close":421.6,
+        "volume":3666566.0
+    },
+    {
+        "datetime":"2026-11-30T12:15:00.000Z",
+        "symbol":"NSE:BEL",
+        "open":421.5,
+        "high":423.65,
+        "low":419.25,
+        "close":419.9,
+        "volume":3887393.0
+    },
+    {
+        "datetime":"2026-11-30T13:15:00.000Z",
+        "symbol":"NSE:BEL",
+        "open":419.85,
+        "high":423.3,
+        "low":418.7,
+        "close":419.35,
+        "volume":2484303.0
+    },
+    {
+        "datetime":"2026-11-30T14:15:00.000Z",
+        "symbol":"NSE:BEL",
+        "open":419.45,
+        "high":419.85,
+        "low":417.6,
+        "close":418.1,
+        "volume":4439504.0
     }
 ]
