@@ -1,59 +1,5 @@
 [
     {
-        "datetime":"2026-04-07T14:15:00.000Z",
-        "symbol":"NSE:SBIN",
-        "open":1023.5,
-        "high":1024.55,
-        "low":1022.7,
-        "close":1023.45,
-        "volume":300928.0
-    },
-    {
-        "datetime":"2026-04-07T14:30:00.000Z",
-        "symbol":"NSE:SBIN",
-        "open":1023.6,
-        "high":1025.05,
-        "low":1021.95,
-        "close":1024.0,
-        "volume":484355.0
-    },
-    {
-        "datetime":"2026-04-07T14:45:00.000Z",
-        "symbol":"NSE:SBIN",
-        "open":1024.3,
-        "high":1030.0,
-        "low":1023.65,
-        "close":1029.1,
-        "volume":1077447.0
-    },
-    {
-        "datetime":"2026-04-07T15:00:00.000Z",
-        "symbol":"NSE:SBIN",
-        "open":1029.4,
-        "high":1033.7,
-        "low":1028.2,
-        "close":1028.7,
-        "volume":2022094.0
-    },
-    {
-        "datetime":"2026-04-07T15:15:00.000Z",
-        "symbol":"NSE:SBIN",
-        "open":1029.4,
-        "high":1031.65,
-        "low":1026.65,
-        "close":1028.0,
-        "volume":2147944.0
-    },
-    {
-        "datetime":"2026-04-08T09:15:00.000Z",
-        "symbol":"NSE:SBIN",
-        "open":1073.95,
-        "high":1077.7,
-        "low":1068.0,
-        "close":1070.5,
-        "volume":3252177.0
-    },
-    {
         "datetime":"2026-04-08T09:30:00.000Z",
         "symbol":"NSE:SBIN",
         "open":1070.65,
@@ -35998,5 +35944,59 @@
         "low":1114.0,
         "close":1115.5,
         "volume":831151.0
+    },
+    {
+        "datetime":"2026-12-04T09:15:00.000Z",
+        "symbol":"NSE:SBIN",
+        "open":1116.0,
+        "high":1118.4,
+        "low":1108.3,
+        "close":1115.0,
+        "volume":638801.0
+    },
+    {
+        "datetime":"2026-12-04T09:30:00.000Z",
+        "symbol":"NSE:SBIN",
+        "open":1113.6,
+        "high":1115.8,
+        "low":1111.8,
+        "close":1114.0,
+        "volume":518506.0
+    },
+    {
+        "datetime":"2026-12-04T09:45:00.000Z",
+        "symbol":"NSE:SBIN",
+        "open":1114.3,
+        "high":1120.0,
+        "low":1113.8,
+        "close":1118.0,
+        "volume":360066.0
+    },
+    {
+        "datetime":"2026-12-04T10:00:00.000Z",
+        "symbol":"NSE:SBIN",
+        "open":1117.7,
+        "high":1122.2,
+        "low":1106.8,
+        "close":1120.0,
+        "volume":1512216.0
+    },
+    {
+        "datetime":"2026-12-04T10:15:00.000Z",
+        "symbol":"NSE:SBIN",
+        "open":1120.1,
+        "high":1126.6,
+        "low":1117.4,
+        "close":1123.9,
+        "volume":995573.0
+    },
+    {
+        "datetime":"2026-12-04T10:30:00.000Z",
+        "symbol":"NSE:SBIN",
+        "open":1124.0,
+        "high":1129.0,
+        "low":1120.3,
+        "close":1128.2,
+        "volume":387295.0
     }
 ]

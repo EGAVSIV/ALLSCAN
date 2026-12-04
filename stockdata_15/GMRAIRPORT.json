@@ -1,59 +1,5 @@
 [
     {
-        "datetime":"2026-04-07T14:15:00.000Z",
-        "symbol":"NSE:GMRAIRPORT",
-        "open":90.96,
-        "high":91.03,
-        "low":90.81,
-        "close":90.9,
-        "volume":101766.0
-    },
-    {
-        "datetime":"2026-04-07T14:30:00.000Z",
-        "symbol":"NSE:GMRAIRPORT",
-        "open":90.89,
-        "high":90.93,
-        "low":90.73,
-        "close":90.85,
-        "volume":142675.0
-    },
-    {
-        "datetime":"2026-04-07T14:45:00.000Z",
-        "symbol":"NSE:GMRAIRPORT",
-        "open":90.85,
-        "high":91.04,
-        "low":90.77,
-        "close":90.97,
-        "volume":231304.0
-    },
-    {
-        "datetime":"2026-04-07T15:00:00.000Z",
-        "symbol":"NSE:GMRAIRPORT",
-        "open":90.96,
-        "high":91.25,
-        "low":90.71,
-        "close":90.94,
-        "volume":1396489.0
-    },
-    {
-        "datetime":"2026-04-07T15:15:00.000Z",
-        "symbol":"NSE:GMRAIRPORT",
-        "open":90.92,
-        "high":91.0,
-        "low":90.76,
-        "close":91.0,
-        "volume":1203901.0
-    },
-    {
-        "datetime":"2026-04-08T09:15:00.000Z",
-        "symbol":"NSE:GMRAIRPORT",
-        "open":94.0,
-        "high":95.64,
-        "low":93.85,
-        "close":94.8,
-        "volume":1765054.0
-    },
-    {
         "datetime":"2026-04-08T09:30:00.000Z",
         "symbol":"NSE:GMRAIRPORT",
         "open":94.81,
@@ -35998,5 +35944,59 @@
         "low":100.24,
         "close":100.5,
         "volume":453681.0
+    },
+    {
+        "datetime":"2026-12-04T09:15:00.000Z",
+        "symbol":"NSE:GMRAIRPORT",
+        "open":100.4,
+        "high":100.59,
+        "low":99.7,
+        "close":100.38,
+        "volume":807368.0
+    },
+    {
+        "datetime":"2026-12-04T09:30:00.000Z",
+        "symbol":"NSE:GMRAIRPORT",
+        "open":100.34,
+        "high":100.39,
+        "low":99.86,
+        "close":99.87,
+        "volume":314738.0
+    },
+    {
+        "datetime":"2026-12-04T09:45:00.000Z",
+        "symbol":"NSE:GMRAIRPORT",
+        "open":99.9,
+        "high":100.11,
+        "low":99.55,
+        "close":99.61,
+        "volume":143459.0
+    },
+    {
+        "datetime":"2026-12-04T10:00:00.000Z",
+        "symbol":"NSE:GMRAIRPORT",
+        "open":99.61,
+        "high":99.97,
+        "low":98.88,
+        "close":99.72,
+        "volume":590888.0
+    },
+    {
+        "datetime":"2026-12-04T10:15:00.000Z",
+        "symbol":"NSE:GMRAIRPORT",
+        "open":99.75,
+        "high":99.78,
+        "low":99.22,
+        "close":99.69,
+        "volume":343619.0
+    },
+    {
+        "datetime":"2026-12-04T10:30:00.000Z",
+        "symbol":"NSE:GMRAIRPORT",
+        "open":99.64,
+        "high":100.15,
+        "low":99.55,
+        "close":100.0,
+        "volume":338401.0
     }
 ]

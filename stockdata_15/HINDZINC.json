@@ -1,59 +1,5 @@
 [
     {
-        "datetime":"2026-04-07T14:15:00.000Z",
-        "symbol":"NSE:HINDZINC",
-        "open":534.3,
-        "high":534.6,
-        "low":533.0,
-        "close":533.95,
-        "volume":87863.0
-    },
-    {
-        "datetime":"2026-04-07T14:30:00.000Z",
-        "symbol":"NSE:HINDZINC",
-        "open":533.75,
-        "high":534.95,
-        "low":533.0,
-        "close":534.4,
-        "volume":119125.0
-    },
-    {
-        "datetime":"2026-04-07T14:45:00.000Z",
-        "symbol":"NSE:HINDZINC",
-        "open":534.2,
-        "high":535.5,
-        "low":533.55,
-        "close":535.0,
-        "volume":188161.0
-    },
-    {
-        "datetime":"2026-04-07T15:00:00.000Z",
-        "symbol":"NSE:HINDZINC",
-        "open":535.05,
-        "high":538.5,
-        "low":535.0,
-        "close":537.8,
-        "volume":529194.0
-    },
-    {
-        "datetime":"2026-04-07T15:15:00.000Z",
-        "symbol":"NSE:HINDZINC",
-        "open":537.75,
-        "high":541.5,
-        "low":537.3,
-        "close":538.3,
-        "volume":1320240.0
-    },
-    {
-        "datetime":"2026-04-08T09:15:00.000Z",
-        "symbol":"NSE:HINDZINC",
-        "open":560.0,
-        "high":568.35,
-        "low":556.4,
-        "close":557.45,
-        "volume":1850169.0
-    },
-    {
         "datetime":"2026-04-08T09:30:00.000Z",
         "symbol":"NSE:HINDZINC",
         "open":557.45,
@@ -35998,5 +35944,59 @@
         "low":545.4,
         "close":546.55,
         "volume":227947.0
+    },
+    {
+        "datetime":"2026-12-04T09:15:00.000Z",
+        "symbol":"NSE:HINDZINC",
+        "open":543.7,
+        "high":544.45,
+        "low":539.7,
+        "close":542.55,
+        "volume":146141.0
+    },
+    {
+        "datetime":"2026-12-04T09:30:00.000Z",
+        "symbol":"NSE:HINDZINC",
+        "open":542.55,
+        "high":543.35,
+        "low":541.55,
+        "close":541.7,
+        "volume":56262.0
+    },
+    {
+        "datetime":"2026-12-04T09:45:00.000Z",
+        "symbol":"NSE:HINDZINC",
+        "open":541.9,
+        "high":542.05,
+        "low":541.0,
+        "close":541.3,
+        "volume":42507.0
+    },
+    {
+        "datetime":"2026-12-04T10:00:00.000Z",
+        "symbol":"NSE:HINDZINC",
+        "open":541.15,
+        "high":541.9,
+        "low":537.85,
+        "close":541.0,
+        "volume":136558.0
+    },
+    {
+        "datetime":"2026-12-04T10:15:00.000Z",
+        "symbol":"NSE:HINDZINC",
+        "open":541.35,
+        "high":541.95,
+        "low":540.65,
+        "close":541.35,
+        "volume":25994.0
+    },
+    {
+        "datetime":"2026-12-04T10:30:00.000Z",
+        "symbol":"NSE:HINDZINC",
+        "open":541.25,
+        "high":541.75,
+        "low":540.65,
+        "close":541.4,
+        "volume":6554.0
     }
 ]

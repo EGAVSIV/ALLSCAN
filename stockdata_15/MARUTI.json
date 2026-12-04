@@ -1,59 +1,5 @@
 [
     {
-        "datetime":"2026-04-07T14:15:00.000Z",
-        "symbol":"NSE:MARUTI",
-        "open":12711.0,
-        "high":12749.0,
-        "low":12696.0,
-        "close":12748.0,
-        "volume":11267.0
-    },
-    {
-        "datetime":"2026-04-07T14:30:00.000Z",
-        "symbol":"NSE:MARUTI",
-        "open":12747.0,
-        "high":12760.0,
-        "low":12712.0,
-        "close":12723.0,
-        "volume":17312.0
-    },
-    {
-        "datetime":"2026-04-07T14:45:00.000Z",
-        "symbol":"NSE:MARUTI",
-        "open":12723.0,
-        "high":12775.0,
-        "low":12712.0,
-        "close":12774.0,
-        "volume":22271.0
-    },
-    {
-        "datetime":"2026-04-07T15:00:00.000Z",
-        "symbol":"NSE:MARUTI",
-        "open":12772.0,
-        "high":12800.0,
-        "low":12758.0,
-        "close":12779.0,
-        "volume":58671.0
-    },
-    {
-        "datetime":"2026-04-07T15:15:00.000Z",
-        "symbol":"NSE:MARUTI",
-        "open":12779.0,
-        "high":12835.0,
-        "low":12775.0,
-        "close":12813.0,
-        "volume":61827.0
-    },
-    {
-        "datetime":"2026-04-08T09:15:00.000Z",
-        "symbol":"NSE:MARUTI",
-        "open":13313.0,
-        "high":13507.0,
-        "low":13210.0,
-        "close":13440.0,
-        "volume":117858.0
-    },
-    {
         "datetime":"2026-04-08T09:30:00.000Z",
         "symbol":"NSE:MARUTI",
         "open":13449.0,
@@ -35998,5 +35944,59 @@
         "low":13558.0,
         "close":13580.0,
         "volume":37916.0
+    },
+    {
+        "datetime":"2026-12-04T09:15:00.000Z",
+        "symbol":"NSE:MARUTI",
+        "open":13571.0,
+        "high":13571.0,
+        "low":13475.0,
+        "close":13529.0,
+        "volume":23047.0
+    },
+    {
+        "datetime":"2026-12-04T09:30:00.000Z",
+        "symbol":"NSE:MARUTI",
+        "open":13528.0,
+        "high":13528.0,
+        "low":13457.0,
+        "close":13463.0,
+        "volume":11978.0
+    },
+    {
+        "datetime":"2026-12-04T09:45:00.000Z",
+        "symbol":"NSE:MARUTI",
+        "open":13459.0,
+        "high":13531.0,
+        "low":13459.0,
+        "close":13506.0,
+        "volume":5430.0
+    },
+    {
+        "datetime":"2026-12-04T10:00:00.000Z",
+        "symbol":"NSE:MARUTI",
+        "open":13508.0,
+        "high":13508.0,
+        "low":13400.0,
+        "close":13470.0,
+        "volume":53669.0
+    },
+    {
+        "datetime":"2026-12-04T10:15:00.000Z",
+        "symbol":"NSE:MARUTI",
+        "open":13476.0,
+        "high":13516.0,
+        "low":13441.0,
+        "close":13485.0,
+        "volume":18873.0
+    },
+    {
+        "datetime":"2026-12-04T10:30:00.000Z",
+        "symbol":"NSE:MARUTI",
+        "open":13486.0,
+        "high":13567.0,
+        "low":13481.0,
+        "close":13563.0,
+        "volume":8151.0
     }
 ]

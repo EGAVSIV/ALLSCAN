@@ -4687,5 +4687,14 @@
         "low":2329.4,
         "close":2356.7,
         "volume":373208.0
+    },
+    {
+        "datetime":"2026-12-04T09:15:00.000Z",
+        "symbol":"NSE:WAAREEENER",
+        "open":2356.6,
+        "high":2362.0,
+        "low":2323.8,
+        "close":2336.6,
+        "volume":105702.0
     }
 ]
